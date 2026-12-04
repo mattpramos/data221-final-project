@@ -1,8 +1,8 @@
 variable,meaning,units,dimension,source,pct_missing_raw,pct_imputed_final
 pm25,"PM2.5 air pollution, mean annual exposure",micrograms per cubic metre (µg/m³),Outcome,World Bank WDI (EN.ATM.PM25.MC.M3),7.8,0.0
-gdp_pc_ppp,"GDP per capita, PPP",constant 2021 international $,Economic,World Bank WDI (NY.GDP.PCAP.PP.KD),8.3,0.0
-industry_share,"Industry (incl. construction), value added",% of GDP,Economic,World Bank WDI (NV.IND.TOTL.ZS),7.0,0.1
-renewable_share,Renewable energy consumption,% of total final energy consumption,Energy & environment,World Bank WDI (EG.FEC.RNEW.ZS),8.8,7.3
+gdp_pc_ppp,"GDP per capita, PPP",constant 2021 international $,Economic,World Bank WDI (NY.GDP.PCAP.PP.KD),8.3,0.1
+industry_share,"Industry (incl. construction), value added",% of GDP,Economic,World Bank WDI (NV.IND.TOTL.ZS),6.8,0.1
+renewable_share,Renewable energy consumption,% of total final energy consumption,Energy & environment,World Bank WDI (EG.FEC.RNEW.ZS),2.3,0.0
 co2_pc,CO2 emissions per capita (excluding LULUCF),t CO2e per capita,Energy & environment,World Bank WDI (EN.GHG.CO2.PC.CE.AR5),6.5,0.0
 forest_share,Forest area,% of land area,Energy & environment,World Bank WDI (AG.LND.FRST.ZS),1.4,0.0
 urban_share,Urban population,% of total population,Urbanization & population,World Bank WDI (SP.URB.TOTL.IN.ZS),0.0,0.0
